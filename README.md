@@ -1,6 +1,6 @@
 # Title of the Project
 
-**Energy Optimization in Electric Vehicle Charging Using Neural Network and Gaussian Probability**
+**Energy Optimization in EV Charging Using Neural Network and Gaussian Probability**
 
 This project predicts future electric vehicle (EV) charging demand using an Artificial Neural Network (ANN) and Gaussian Process Regression (GPR). It also uses the predicted demand to create a cost-effective charging schedule while considering charging station capacity and electricity prices.
 
