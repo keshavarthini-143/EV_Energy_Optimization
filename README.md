@@ -64,29 +64,8 @@ The system follows these main steps:
 7. **Optimization:** Linear Programming creates a charging schedule based on electricity tariffs and station capacity.
 8. **Result Visualization:** Prediction accuracy, prediction intervals, demand alerts, and estimated cost comparisons are displayed.
 
-**Architecture Flow:**
+<img width="870" height="477" alt="image" src="https://github.com/user-attachments/assets/3908f62a-d855-491a-a0a0-67d85229252f" />
 
-Dataset (ACN-Data)  
-↓  
-Data Preprocessing  
-↓  
-Feature Extraction  
-↓  
-Artificial Neural Network (ANN)  
-↓  
-Initial Demand Prediction  
-↓  
-Gaussian Process Regression (GPR)  
-↓  
-Improved Prediction and Uncertainty Estimation  
-↓  
-Demand Analysis and Peak Alerts  
-↓  
-Linear Programming Optimization  
-↓  
-Optimized Charging Schedule  
-↓  
-Result Visualization
 
 ## Output
 
@@ -98,6 +77,8 @@ The system predicts the next-hour EV charging demand using the trained ANN model
 - MAE: 8.3425 kWh
 - RMSE: 11.5266 kWh
 - R² Score: 0.7893
+  <img width="956" height="377" alt="image" src="https://github.com/user-attachments/assets/ca7dbb6c-57fd-4f97-99f2-bfbfe7c08571" />
+
 
 ### Output 2 – Prediction Uncertainty Analysis
 
@@ -107,6 +88,7 @@ The Gaussian Process Regression model estimates prediction uncertainty. A confor
 - Prediction Interval Coverage Probability (PICP): 96.50%
 - Mean Prediction Interval Width (MPIW): 53.23 kWh
 - Calibration quantile: 2.9619
+<img width="953" height="376" alt="image" src="https://github.com/user-attachments/assets/cfe34c87-cd6e-48ad-bf2a-c8a650d448cc" />
 
 ### Output 3 – Peak Demand Alert
 
@@ -132,6 +114,8 @@ The Linear Programming method shifts flexible charging energy towards lower-tari
 **Estimated Cost Reduction: 3.9%**
 
 *Note: The cost reduction is based on illustrative electricity tariff values and the predicted demand. It is not a measured real-world saving.*
+<img width="956" height="402" alt="image" src="https://github.com/user-attachments/assets/a8a82ba9-6ad4-4ed8-8892-bfefea0aa019" />
+
 
 ## Results and Impact
 
