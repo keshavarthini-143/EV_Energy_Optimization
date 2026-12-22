@@ -137,3 +137,18 @@ The project is based on research related to:
 4. Conformal prediction for prediction interval calibration.
 5. Linear Programming for energy scheduling and optimization.
 6. ACN-Data: A Public Dataset for Electric Vehicle Charging Research.
+
+[1] Z. J. Lee, T. Li, and S. H. Low, “ACN-Data: Analysis and Applications of an Open EV Charging Dataset,” in Proc. 10th ACM Int. Conf. Future Energy Systems (e-Energy ’19), 2019, pp. 139–149. 
+authors.library.caltech.edu+1
+
+
+[2] C. E. Rasmussen and C. K. I. Williams, Gaussian Processes for Machine Learning. Cambridge, MA, USA: MIT Press, 2006. 
+the Gaussian Process web site
+
+
+[3] J. Lei, M. G'Sell, A. Rinaldo, R. J. Tibshirani, and L. Wasserman, “Distribution-Free Predictive Inference for Regression,” Journal of the American Statistical Association, vol. 113, no. 523, pp. 1094–1111, 2018. 
+Taylor & Francis Online
+
+
+[4] D. P. Kingma and J. Ba, “Adam: A Method for Stochastic Optimization,” in Proc. Int. Conf. Learning Representations (ICLR), 2015. 
+da
